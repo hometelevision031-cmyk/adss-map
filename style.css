@@ -1,0 +1,25 @@
+.controls {
+    text-align: center;
+    margin-bottom: 10px;
+}
+
+.controls button {
+    margin: 5px;
+}
+
+/* Светлая тема */
+.light-theme {
+    background: #f5f5f5;
+    color: #222;
+}
+
+.light-theme header,
+.light-theme #list {
+    background: #ffffff;
+    color: #222;
+}
+
+.light-theme input {
+    background: #eee;
+    color: #000;
+}
